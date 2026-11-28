@@ -1,0 +1,96 @@
+{
+  "week_of": "2026-11-29",
+  "meals_requested": 3,
+  "nights": [
+    "Monday",
+    "Wednesday",
+    "Thursday"
+  ],
+  "meals": [
+    {
+      "day": "Monday",
+      "id": "green-shakshuka-avocado-feta",
+      "name": "Green Shakshuka with Avocado, Chile, and Feta",
+      "protein": "eggs",
+      "vegetarian": true,
+      "veg_sub_note": null,
+      "total_min": 35,
+      "servings": 4,
+      "source_url": null,
+      "nutrition_per_serving": {
+        "calories": 330,
+        "protein_g": 14,
+        "carbs_g": 12,
+        "fat_g": 25,
+        "fiber_g": 5,
+        "sodium_mg": 480,
+        "source": "estimated"
+      },
+      "tags": [
+        "quick",
+        "one-pot",
+        "light",
+        "weeknight"
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "id": "lentil-halloumi-curry",
+      "name": "Easy Lentil and Halloumi Curry",
+      "protein": "lentils",
+      "vegetarian": true,
+      "veg_sub_note": null,
+      "total_min": 45,
+      "servings": 3,
+      "source_url": "https://www.easycheesyvegetarian.com/lentil-halloumi-curry/",
+      "nutrition_per_serving": {
+        "calories": 451,
+        "protein_g": 27.5,
+        "carbs_g": 35.7,
+        "fat_g": 23.6,
+        "fiber_g": 8.6,
+        "sodium_mg": 764,
+        "source": "site"
+      },
+      "tags": [
+        "curry",
+        "one-pot",
+        "hearty",
+        "make-ahead"
+      ]
+    },
+    {
+      "day": "Thursday",
+      "id": "kale-power-salad-spicy-almond",
+      "name": "Kale Power Salad with Spicy Almond Dressing",
+      "protein": "tofu",
+      "vegetarian": true,
+      "veg_sub_note": null,
+      "total_min": 55,
+      "servings": 4,
+      "source_url": "https://thefirstmess.com/2022/02/02/kale-power-salad-vegan-spicy-almond-dressing/",
+      "nutrition_per_serving": {
+        "calories": 570,
+        "protein_g": 15,
+        "carbs_g": 45,
+        "fat_g": 38,
+        "fiber_g": 10,
+        "sodium_mg": 450,
+        "source": "estimated"
+      },
+      "tags": [
+        "salad",
+        "sheet-pan",
+        "hearty",
+        "bowl",
+        "gluten-free"
+      ]
+    }
+  ],
+  "nutrition_avg_per_serving": {
+    "calories": 450,
+    "protein_g": 18.8,
+    "carbs_g": 30.9,
+    "fat_g": 28.9
+  }
+}

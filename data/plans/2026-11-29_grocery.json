@@ -1,0 +1,302 @@
+{
+  "week_of": "2026-11-29",
+  "meals": [
+    "Green Shakshuka with Avocado, Chile, and Feta",
+    "Easy Lentil and Halloumi Curry",
+    "Kale Power Salad with Spicy Almond Dressing"
+  ],
+  "sections": {
+    "produce": [
+      {
+        "item": "avocado",
+        "quantity": null,
+        "unit": null,
+        "for": [
+          "Green Shakshuka with Avocado, Chile, and Feta"
+        ],
+        "display": "avocado, for serving"
+      },
+      {
+        "item": "avocado",
+        "quantity": 1.0,
+        "unit": "count",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "1 avocado"
+      },
+      {
+        "item": "garlic",
+        "quantity": 7.0,
+        "unit": "clove",
+        "for": [
+          "Green Shakshuka with Avocado, Chile, and Feta",
+          "Easy Lentil and Halloumi Curry",
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "7 cloves garlic"
+      },
+      {
+        "item": "kale",
+        "quantity": 6.0,
+        "unit": "cup",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "6 cups kale"
+      },
+      {
+        "item": "leeks",
+        "quantity": 3.0,
+        "unit": "count",
+        "for": [
+          "Green Shakshuka with Avocado, Chile, and Feta"
+        ],
+        "display": "3 leeks"
+      },
+      {
+        "item": "lemon",
+        "quantity": 1.0,
+        "unit": "count",
+        "for": [
+          "Green Shakshuka with Avocado, Chile, and Feta"
+        ],
+        "display": "1 lemon"
+      },
+      {
+        "item": "lime juice",
+        "quantity": 2.0,
+        "unit": "tbsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 tbsp lime juice"
+      },
+      {
+        "item": "mushrooms",
+        "quantity": 6.0,
+        "unit": "count",
+        "for": [
+          "Easy Lentil and Halloumi Curry"
+        ],
+        "display": "6 mushrooms"
+      },
+      {
+        "item": "onion",
+        "quantity": 1.0,
+        "unit": "count",
+        "for": [
+          "Easy Lentil and Halloumi Curry"
+        ],
+        "display": "1 onion"
+      },
+      {
+        "item": "red onion",
+        "quantity": 1.0,
+        "unit": "count",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "1 red onion"
+      },
+      {
+        "item": "soft fresh herbs (basil, parsley, cilantro)",
+        "quantity": 1.0,
+        "unit": "cup",
+        "for": [
+          "Green Shakshuka with Avocado, Chile, and Feta"
+        ],
+        "display": "1 cup soft fresh herbs (basil, parsley, cilantro)"
+      },
+      {
+        "item": "sweet potato",
+        "quantity": 2.0,
+        "unit": "count",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 sweet potatoes"
+      },
+      {
+        "item": "tender greens (spinach, arugula, baby kale)",
+        "quantity": 10.0,
+        "unit": "oz",
+        "for": [
+          "Green Shakshuka with Avocado, Chile, and Feta"
+        ],
+        "display": "10 oz tender greens (spinach, arugula, baby kale)"
+      },
+      {
+        "item": "zucchini",
+        "quantity": 0.5,
+        "unit": "count",
+        "for": [
+          "Easy Lentil and Halloumi Curry"
+        ],
+        "display": "\u00bd zucchini"
+      }
+    ],
+    "dairy-eggs": [
+      {
+        "item": "feta cheese",
+        "quantity": 0.25,
+        "unit": "cup",
+        "for": [
+          "Green Shakshuka with Avocado, Chile, and Feta"
+        ],
+        "display": "\u00bc cup feta cheese"
+      },
+      {
+        "item": "halloumi cheese",
+        "quantity": 225.0,
+        "unit": "g",
+        "for": [
+          "Easy Lentil and Halloumi Curry"
+        ],
+        "display": "225 g halloumi cheese"
+      }
+    ],
+    "pantry": [
+      {
+        "item": "arrowroot powder",
+        "quantity": 2.0,
+        "unit": "tbsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 tbsp arrowroot powder"
+      },
+      {
+        "item": "brown lentils",
+        "quantity": 120.0,
+        "unit": "g",
+        "for": [
+          "Easy Lentil and Halloumi Curry"
+        ],
+        "display": "120 g brown lentils"
+      },
+      {
+        "item": "canned chopped tomatoes",
+        "quantity": 400.0,
+        "unit": "g",
+        "for": [
+          "Easy Lentil and Halloumi Curry"
+        ],
+        "display": "400 g canned chopped tomatoes"
+      },
+      {
+        "item": "cornmeal",
+        "quantity": 2.0,
+        "unit": "tbsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 tbsp cornmeal"
+      },
+      {
+        "item": "hot sauce",
+        "quantity": 1.0,
+        "unit": "tsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "1 tsp hot sauce"
+      },
+      {
+        "item": "maple syrup",
+        "quantity": 2.0,
+        "unit": "tsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 tsp maple syrup"
+      },
+      {
+        "item": "nutritional yeast",
+        "quantity": 1.0,
+        "unit": "tbsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "1 tbsp nutritional yeast"
+      },
+      {
+        "item": "nutritional yeast",
+        "quantity": 2.0,
+        "unit": "tsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 tsp nutritional yeast"
+      },
+      {
+        "item": "sliced almonds",
+        "quantity": 0.5,
+        "unit": "cup",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "\u00bd cup sliced almonds"
+      },
+      {
+        "item": "toasted sliced almonds",
+        "quantity": 0.25,
+        "unit": "cup",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "\u00bc cup toasted sliced almonds"
+      },
+      {
+        "item": "vegetable stock",
+        "quantity": 375.0,
+        "unit": "ml",
+        "for": [
+          "Easy Lentil and Halloumi Curry"
+        ],
+        "display": "375 ml vegetable stock"
+      }
+    ],
+    "spices": [
+      {
+        "item": "garam masala",
+        "quantity": 1.0,
+        "unit": "tsp",
+        "for": [
+          "Easy Lentil and Halloumi Curry"
+        ],
+        "display": "1 tsp garam masala"
+      },
+      {
+        "item": "ground cumin",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "for": [
+          "Easy Lentil and Halloumi Curry"
+        ],
+        "display": "\u00bd tsp ground cumin"
+      },
+      {
+        "item": "smoked paprika",
+        "quantity": 1.0,
+        "unit": "tsp",
+        "for": [
+          "Easy Lentil and Halloumi Curry"
+        ],
+        "display": "1 tsp smoked paprika"
+      }
+    ],
+    "other": [
+      {
+        "item": "firm or extra-firm tofu",
+        "quantity": 350.0,
+        "unit": "g",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "350 g firm or extra-firm tofu"
+      }
+    ]
+  },
+  "note": "Pantry staples (salt, pepper, oils, soy sauce, common vinegars, sugar, flour, butter, eggs, rice, garlic) are excluded - check you have them."
+}
