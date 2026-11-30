@@ -80,12 +80,22 @@ week.
    first, tagged "<sunday> meal plan:", leaving favorites and hand-added items).
    Night dates are the plan's Sunday plus the weekday, so Monday is the day after.
 2. `python scripts/grocery.py [YYYY-MM-DD]` — writes `data/plans/<sunday>_grocery.json`.
+   Ingredients are combined across recipes: the same item merges into one line, "no unit"
+   and "count" are the same thing, and an item with no quantity ("avocado, for serving")
+   folds into the same item wherever it has one. If two recipes spell one ingredient
+   differently ("sliced almonds" vs "toasted sliced almonds"), fix the item name in
+   `data/recipes.json` so they merge. (Fixed 2026-11-29 after avocado and almonds were each listed twice.)
 3. `node scripts/anylist_push.js [YYYY-MM-DD]` — pushes items to the AnyList list
    named in `~/.meal-planner/anylist.env`. **Exit code 2 means credentials are
    missing and nothing was pushed** — surface that in the run summary rather than
    treating the run as successful. Exit 4 means the `anylist` package isn't installed.
    Exit 5 means there is no grocery file for the week it resolved to — check the
    week it names in the error, since that is the one it was about to push.
+   Re-running a week is safe even after the household has shopped: items already
+   on the list, or checked off with that week's tag (`<sunday> meal plan:` for recipe
+   items, `Weekly favorite (<sunday>)` for favorites), are skipped, never re-added.
+   `--dry-run` prints what would be added without touching the list. To replace a
+   week's dinners, remove only that week's still-unchecked recipe items first.
    The script prints the week it is pushing; confirm that line matches the week
    you intend, and pass the Sunday explicitly (`node scripts/anylist_push.js
    YYYY-MM-DD`) whenever there is any doubt.

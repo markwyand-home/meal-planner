@@ -1,8 +1,9 @@
 """Build the weekly grocery list from a meal plan.
 
 Aggregates every non-pantry-staple ingredient across the week's 4 recipes,
-merges duplicate items (same normalized name + unit), and groups by store
-section. Writes data/plans/<week>_grocery.json and prints a readable list.
+merges duplicate items across recipes (same name; "no unit" and "count" are the
+same thing, and an item with no quantity such as "avocado, for serving" folds into
+the same item wherever it has one), and groups by store section. Writes data/plans/<week>_grocery.json and prints a readable list.
 
 Run: MEAL_PLANNER_HOME="<project dir>" cat scripts/grocery.py | python - [YYYY-MM-DD]
 """
@@ -96,7 +97,8 @@ def main():
         for ing in r["ingredients"]:
             if ing["pantry_staple"]:
                 continue
-            key = (ing["item"], ing["unit"])
+            # "no unit" and "count" both mean whole items, so they share one line.
+            key = (ing["item"], None if ing["unit"] in (None, "count") else ing["unit"])
             e = merged.setdefault(key, {"item": ing["item"], "unit": ing["unit"], "quantity": 0.0,
                                         "has_qty": False, "category": ing["category"], "sources": [],
                                         "qualifier": ing.get("qualifier")})
@@ -107,6 +109,19 @@ def main():
                 e["has_qty"] = True
             if r["name"] not in e["sources"]:
                 e["sources"].append(r["name"])
+
+    # An entry with no quantity at all ("avocado, for serving") adds nothing to buy
+    # when the same item is quantified elsewhere in the week: fold it into that line.
+    quantified = {}
+    for (item, _), e in merged.items():
+        if e["has_qty"]:
+            quantified.setdefault(item, e)
+    for key in [k for k, e in merged.items() if not e["has_qty"] and k[0] in quantified]:
+        target = quantified[key[0]]
+        for src in merged[key]["sources"]:
+            if src not in target["sources"]:
+                target["sources"].append(src)
+        del merged[key]
 
     sections = {}
     for e in merged.values():

@@ -8,6 +8,7 @@
  *
  * Run:  node scripts/anylist_push.js [YYYY-MM-DD]
  *       node scripts/anylist_push.js --clear   (removes every item from the list)
+ *       node scripts/anylist_push.js [YYYY-MM-DD] --dry-run   (print what would be added)
  * The project folder is found from the script's location; override with
  * MEAL_PLANNER_HOME if you run it from elsewhere or pipe it via stdin.
  *
@@ -159,7 +160,9 @@ function categoryFor(it, section, rules) {
     process.exit(0);
   }
 
-  const week = weekSunday(process.argv[2]);
+  const args = process.argv.slice(2);
+  const dryRun = args.includes("--dry-run");
+  const week = weekSunday(args.find(a => /^\d{4}-\d{2}-\d{2}$/.test(a)));
   const groceryPath = path.join(BASE, "data", "plans", `${week}_grocery.json`);
   if (!fs.existsSync(groceryPath)) {
     console.error(`No grocery list for the week of ${week} (${groceryPath}).\n` +
@@ -171,7 +174,14 @@ function categoryFor(it, section, rules) {
   const rules = loadRules();
 
   const existing = new Set(list.items.filter(i => !i.checked).map(i => i.name.toLowerCase()));
+  // Re-running a week after the household has shopped must not bring back what
+  // they already bought: items checked off with this week's tag count as done too.
+  const bought = new Set(list.items
+    .filter(i => i.checked && ((i.details || "").startsWith(`${week} meal plan:`) || i.details === `Weekly favorite (${week})`))
+    .map(i => i.name.toLowerCase()));
+  const act = async (item) => { if (!dryRun) await list.addItem(item); };
   let added = 0, skipped = 0, staples = 0;
+  const wouldAdd = [];
   const staplesOmitted = [], converted = [];
   for (const [section, items] of Object.entries(grocery.sections)) {
     for (const raw of items) {
@@ -179,15 +189,17 @@ function categoryFor(it, section, rules) {
       const it = applyProduceConversion(raw, section, rules);
       if (it.display !== raw.display) converted.push(`${raw.display}  ->  ${it.display}`);
       const name = it.display;
-      if (existing.has(name.toLowerCase())) { skipped++; continue; }
+      if (existing.has(name.toLowerCase()) || bought.has(name.toLowerCase())) { skipped++; continue; }
       const item = any.createItem({ name, categoryMatchId: categoryFor(raw, section, rules) });
       item.details = `${grocery.week_of} meal plan: ${raw.for.join(", ")}`;
-      await list.addItem(item);
+      await act(item);
+      wouldAdd.push(name);
       existing.add(name.toLowerCase());
       added++;
     }
   }
-  console.log(`AnyList "${listName}": ${added} items added, ${skipped} already on list, ${staples} pantry staples omitted.`);
+  console.log(`AnyList "${listName}": ${added} items ${dryRun ? "would be added" : "added"}, ${skipped} already on the list or bought this week, ${staples} pantry staples omitted.`);
+  if (dryRun && wouldAdd.length) console.log(`  Would add: ${wouldAdd.join("; ")}`);
   if (staplesOmitted.length) console.log(`  Omitted: ${staplesOmitted.join(", ")}`);
   if (converted.length) console.log(`  Converted to whole-item: ${converted.join("; ")}`);
 
@@ -196,16 +208,19 @@ function categoryFor(it, section, rules) {
   // household staples like bananas, eggs, coffee.
   const favList = any.getFavoriteItemsByListId(list.identifier);
   let favAdded = 0, favSkipped = 0;
+  const favWouldAdd = [];
   if (favList) {
     for (const fav of favList.items) {
-      if (existing.has(fav.name.toLowerCase())) { favSkipped++; continue; }
+      if (existing.has(fav.name.toLowerCase()) || bought.has(fav.name.toLowerCase())) { favSkipped++; continue; }
       const item = any.createItem({ name: fav.name, categoryMatchId: fav.categoryMatchId });
-      item.details = "Weekly favorite";
-      await list.addItem(item);
+      item.details = `Weekly favorite (${week})`;
+      await act(item);
+      favWouldAdd.push(fav.name);
       existing.add(fav.name.toLowerCase());
       favAdded++;
     }
   }
-  console.log(`AnyList "${listName}": ${favAdded} favorites added, ${favSkipped} already on list.`);
+  console.log(`AnyList "${listName}": ${favAdded} favorites ${dryRun ? "would be added" : "added"}, ${favSkipped} already on the list or bought this week.`);
+  if (dryRun && favWouldAdd.length) console.log(`  Would add: ${favWouldAdd.join("; ")}`);
   process.exit(0);
 })().catch(e => { console.error("AnyList push failed:", e.message); process.exit(1); });
