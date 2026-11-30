@@ -9,18 +9,10 @@
     "produce": [
       {
         "item": "avocado",
-        "quantity": null,
+        "quantity": 1.0,
         "unit": null,
         "for": [
-          "Green Shakshuka with Avocado, Chile, and Feta"
-        ],
-        "display": "avocado, for serving"
-      },
-      {
-        "item": "avocado",
-        "quantity": 1.0,
-        "unit": "count",
-        "for": [
+          "Green Shakshuka with Avocado, Chile, and Feta",
           "Kale Power Salad with Spicy Almond Dressing"
         ],
         "display": "1 avocado"
@@ -231,21 +223,12 @@
       },
       {
         "item": "sliced almonds",
-        "quantity": 0.5,
+        "quantity": 0.75,
         "unit": "cup",
         "for": [
           "Kale Power Salad with Spicy Almond Dressing"
         ],
-        "display": "\u00bd cup sliced almonds"
-      },
-      {
-        "item": "toasted sliced almonds",
-        "quantity": 0.25,
-        "unit": "cup",
-        "for": [
-          "Kale Power Salad with Spicy Almond Dressing"
-        ],
-        "display": "\u00bc cup toasted sliced almonds"
+        "display": "\u00be cup sliced almonds"
       },
       {
         "item": "vegetable stock",
