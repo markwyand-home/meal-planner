@@ -1,0 +1,253 @@
+{
+  "week_of": "2026-12-06",
+  "meals": [
+    "Lemony Baked Rice with Artichokes, White Beans, and Caramelized Leeks",
+    "Crispy Gnocchi With Sausage and Broccoli",
+    "Easiest White Bean Soup with Gigantic Croutons, Kale Pesto, and Broiled Scallions",
+    "A Farrotto for All Seasons"
+  ],
+  "sections": {
+    "produce": [
+      {
+        "item": "broccoli",
+        "quantity": 1.0,
+        "unit": "head",
+        "for": [
+          "Crispy Gnocchi With Sausage and Broccoli"
+        ],
+        "display": "1 head broccoli"
+      },
+      {
+        "item": "cherry tomatoes",
+        "quantity": 1.0,
+        "unit": "cup",
+        "for": [
+          "A Farrotto for All Seasons"
+        ],
+        "display": "1 cup cherry tomatoes"
+      },
+      {
+        "item": "corn",
+        "quantity": 2.0,
+        "unit": "ears",
+        "for": [
+          "A Farrotto for All Seasons"
+        ],
+        "display": "2 ears corn"
+      },
+      {
+        "item": "fresh basil",
+        "quantity": null,
+        "unit": null,
+        "for": [
+          "A Farrotto for All Seasons"
+        ],
+        "display": "fresh basil, to finish"
+      },
+      {
+        "item": "fresh basil, chives, mint, or fennel fronds",
+        "quantity": 0.25,
+        "unit": "cup",
+        "for": [
+          "Lemony Baked Rice with Artichokes, White Beans, and Caramelized Leeks"
+        ],
+        "display": "\u00bc cup fresh basil, chives, mint, or fennel fronds"
+      },
+      {
+        "item": "fresh chives",
+        "quantity": null,
+        "unit": null,
+        "for": [
+          "Easiest White Bean Soup with Gigantic Croutons, Kale Pesto, and Broiled Scallions"
+        ],
+        "display": "fresh chives, optional"
+      },
+      {
+        "item": "garlic",
+        "quantity": 4.0,
+        "unit": "clove",
+        "for": [
+          "Crispy Gnocchi With Sausage and Broccoli",
+          "Easiest White Bean Soup with Gigantic Croutons, Kale Pesto, and Broiled Scallions"
+        ],
+        "display": "4 cloves garlic"
+      },
+      {
+        "item": "leeks",
+        "quantity": 3.0,
+        "unit": "count",
+        "for": [
+          "Lemony Baked Rice with Artichokes, White Beans, and Caramelized Leeks"
+        ],
+        "display": "3 leeks"
+      },
+      {
+        "item": "lemon",
+        "quantity": 1.5,
+        "unit": "count",
+        "for": [
+          "Lemony Baked Rice with Artichokes, White Beans, and Caramelized Leeks",
+          "Crispy Gnocchi With Sausage and Broccoli"
+        ],
+        "display": "1\u00bd lemons"
+      },
+      {
+        "item": "onion",
+        "quantity": 0.5,
+        "unit": "count",
+        "for": [
+          "A Farrotto for All Seasons"
+        ],
+        "display": "\u00bd onion"
+      },
+      {
+        "item": "scallions",
+        "quantity": 1.0,
+        "unit": "bunch",
+        "for": [
+          "Easiest White Bean Soup with Gigantic Croutons, Kale Pesto, and Broiled Scallions"
+        ],
+        "display": "1 bunch scallions"
+      },
+      {
+        "item": "yellow onions",
+        "quantity": 1.0,
+        "unit": "count",
+        "for": [
+          "Easiest White Bean Soup with Gigantic Croutons, Kale Pesto, and Broiled Scallions"
+        ],
+        "display": "1 yellow onions"
+      }
+    ],
+    "dairy-eggs": [
+      {
+        "item": "grated parmesan",
+        "quantity": 0.25,
+        "unit": "cup",
+        "for": [
+          "Crispy Gnocchi With Sausage and Broccoli"
+        ],
+        "display": "\u00bc cup grated parmesan"
+      },
+      {
+        "item": "parmesan cheese",
+        "quantity": 0.833,
+        "unit": "cup",
+        "for": [
+          "Lemony Baked Rice with Artichokes, White Beans, and Caramelized Leeks",
+          "A Farrotto for All Seasons"
+        ],
+        "display": "\u215e cup parmesan cheese"
+      },
+      {
+        "item": "parmesan cheese",
+        "quantity": 4.0,
+        "unit": "tbsp",
+        "for": [
+          "Easiest White Bean Soup with Gigantic Croutons, Kale Pesto, and Broiled Scallions"
+        ],
+        "display": "4 tbsp parmesan cheese"
+      }
+    ],
+    "bakery": [
+      {
+        "item": "crusty bread (ciabatta)",
+        "quantity": 1.0,
+        "unit": "loaf",
+        "for": [
+          "Easiest White Bean Soup with Gigantic Croutons, Kale Pesto, and Broiled Scallions"
+        ],
+        "display": "1 loaf crusty bread (ciabatta)"
+      }
+    ],
+    "pantry": [
+      {
+        "item": "basmati rice",
+        "quantity": 1.5,
+        "unit": "cup",
+        "for": [
+          "Lemony Baked Rice with Artichokes, White Beans, and Caramelized Leeks"
+        ],
+        "display": "1\u00bd cups basmati rice"
+      },
+      {
+        "item": "canned white beans",
+        "quantity": 4.0,
+        "unit": "can",
+        "for": [
+          "Lemony Baked Rice with Artichokes, White Beans, and Caramelized Leeks",
+          "Easiest White Bean Soup with Gigantic Croutons, Kale Pesto, and Broiled Scallions"
+        ],
+        "display": "4 cans canned white beans"
+      },
+      {
+        "item": "dry white wine",
+        "quantity": 0.5,
+        "unit": "cup",
+        "for": [
+          "A Farrotto for All Seasons"
+        ],
+        "display": "\u00bd cup dry white wine"
+      },
+      {
+        "item": "marinated artichokes",
+        "quantity": 1.5,
+        "unit": "cup",
+        "for": [
+          "Lemony Baked Rice with Artichokes, White Beans, and Caramelized Leeks"
+        ],
+        "display": "1\u00bd cups marinated artichokes"
+      },
+      {
+        "item": "pearled farro",
+        "quantity": 2.0,
+        "unit": "cup",
+        "for": [
+          "A Farrotto for All Seasons"
+        ],
+        "display": "2 cups pearled farro"
+      },
+      {
+        "item": "shelf-stable potato gnocchi",
+        "quantity": 1.0,
+        "unit": "count",
+        "for": [
+          "Crispy Gnocchi With Sausage and Broccoli"
+        ],
+        "display": "1 shelf-stable potato gnocchi"
+      },
+      {
+        "item": "vegetable stock",
+        "quantity": 9.5,
+        "unit": "cup",
+        "for": [
+          "Lemony Baked Rice with Artichokes, White Beans, and Caramelized Leeks",
+          "Easiest White Bean Soup with Gigantic Croutons, Kale Pesto, and Broiled Scallions",
+          "A Farrotto for All Seasons"
+        ],
+        "display": "9\u00bd cups vegetable stock"
+      }
+    ],
+    "other": [
+      {
+        "item": "italian sausage",
+        "quantity": 1.0,
+        "unit": "lb",
+        "for": [
+          "Crispy Gnocchi With Sausage and Broccoli"
+        ],
+        "display": "1 lb italian sausage"
+      },
+      {
+        "item": "pesto",
+        "quantity": null,
+        "unit": null,
+        "for": [
+          "Easiest White Bean Soup with Gigantic Croutons, Kale Pesto, and Broiled Scallions"
+        ],
+        "display": "pesto, optional"
+      }
+    ]
+  },
+  "note": "Pantry staples (salt, pepper, oils, soy sauce, common vinegars, sugar, flour, butter, eggs, rice, garlic) are excluded - check you have them."
+}
