@@ -1,0 +1,304 @@
+{
+  "week_of": "2026-12-13",
+  "meals": [
+    "Barley Bowls with Chickpeas, Roasted Vegetables & Avocado Dressing",
+    "Parmesan White Beans and Kale with Crunchy, Garlicky Bread Crumbs",
+    "Kale Power Salad with Spicy Almond Dressing",
+    "Charred Cauliflower Pitas with Halloumi and Harissa"
+  ],
+  "sections": {
+    "produce": [
+      {
+        "item": "arugula",
+        "quantity": 2.0,
+        "unit": "cup",
+        "for": [
+          "Charred Cauliflower Pitas with Halloumi and Harissa"
+        ],
+        "display": "2 cups arugula"
+      },
+      {
+        "item": "avocado",
+        "quantity": 2.0,
+        "unit": "count",
+        "for": [
+          "Barley Bowls with Chickpeas, Roasted Vegetables & Avocado Dressing",
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 avocados"
+      },
+      {
+        "item": "broccoli florets",
+        "quantity": 12.0,
+        "unit": "oz",
+        "for": [
+          "Barley Bowls with Chickpeas, Roasted Vegetables & Avocado Dressing"
+        ],
+        "display": "12 oz broccoli florets"
+      },
+      {
+        "item": "brussels sprouts",
+        "quantity": 12.0,
+        "unit": "oz",
+        "for": [
+          "Barley Bowls with Chickpeas, Roasted Vegetables & Avocado Dressing"
+        ],
+        "display": "12 oz brussels sprouts"
+      },
+      {
+        "item": "cauliflower",
+        "quantity": 1.0,
+        "unit": "count",
+        "for": [
+          "Charred Cauliflower Pitas with Halloumi and Harissa"
+        ],
+        "display": "1 cauliflower"
+      },
+      {
+        "item": "fresh rosemary",
+        "quantity": 1.0,
+        "unit": "tsp",
+        "for": [
+          "Parmesan White Beans and Kale with Crunchy, Garlicky Bread Crumbs"
+        ],
+        "display": "1 tsp fresh rosemary"
+      },
+      {
+        "item": "garlic",
+        "quantity": 9.0,
+        "unit": "clove",
+        "for": [
+          "Parmesan White Beans and Kale with Crunchy, Garlicky Bread Crumbs",
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "9 cloves garlic"
+      },
+      {
+        "item": "kale",
+        "quantity": 1.0,
+        "unit": "bunch",
+        "for": [
+          "Parmesan White Beans and Kale with Crunchy, Garlicky Bread Crumbs"
+        ],
+        "display": "1 bunch kale"
+      },
+      {
+        "item": "kale",
+        "quantity": 6.0,
+        "unit": "cup",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "6 cups kale"
+      },
+      {
+        "item": "lemon",
+        "quantity": 1.0,
+        "unit": "count",
+        "for": [
+          "Parmesan White Beans and Kale with Crunchy, Garlicky Bread Crumbs"
+        ],
+        "display": "1 lemon"
+      },
+      {
+        "item": "lemon juice",
+        "quantity": 2.0,
+        "unit": "tbsp",
+        "for": [
+          "Barley Bowls with Chickpeas, Roasted Vegetables & Avocado Dressing"
+        ],
+        "display": "2 tbsp lemon juice"
+      },
+      {
+        "item": "lime juice",
+        "quantity": 2.0,
+        "unit": "tbsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 tbsp lime juice"
+      },
+      {
+        "item": "red onion",
+        "quantity": 2.0,
+        "unit": "count",
+        "for": [
+          "Barley Bowls with Chickpeas, Roasted Vegetables & Avocado Dressing",
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 red onions"
+      },
+      {
+        "item": "shallot",
+        "quantity": 3.0,
+        "unit": "count",
+        "for": [
+          "Parmesan White Beans and Kale with Crunchy, Garlicky Bread Crumbs"
+        ],
+        "display": "3 shallots"
+      },
+      {
+        "item": "sweet potato",
+        "quantity": 2.0,
+        "unit": "count",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 sweet potatoes"
+      }
+    ],
+    "dairy-eggs": [
+      {
+        "item": "halloumi cheese",
+        "quantity": 8.0,
+        "unit": "oz",
+        "for": [
+          "Charred Cauliflower Pitas with Halloumi and Harissa"
+        ],
+        "display": "8 oz halloumi cheese"
+      },
+      {
+        "item": "parmesan cheese",
+        "quantity": 0.375,
+        "unit": "cup",
+        "for": [
+          "Parmesan White Beans and Kale with Crunchy, Garlicky Bread Crumbs"
+        ],
+        "display": "\u215c cup parmesan cheese"
+      }
+    ],
+    "bakery": [
+      {
+        "item": "pita",
+        "quantity": 2.0,
+        "unit": "count",
+        "for": [
+          "Charred Cauliflower Pitas with Halloumi and Harissa"
+        ],
+        "display": "2 pitas"
+      }
+    ],
+    "pantry": [
+      {
+        "item": "arrowroot powder",
+        "quantity": 2.0,
+        "unit": "tbsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 tbsp arrowroot powder"
+      },
+      {
+        "item": "canned white beans",
+        "quantity": 3.0,
+        "unit": "can",
+        "for": [
+          "Parmesan White Beans and Kale with Crunchy, Garlicky Bread Crumbs"
+        ],
+        "display": "3 cans canned white beans"
+      },
+      {
+        "item": "chickpeas",
+        "quantity": 3.0,
+        "unit": "cup",
+        "for": [
+          "Barley Bowls with Chickpeas, Roasted Vegetables & Avocado Dressing"
+        ],
+        "display": "3 cups chickpeas"
+      },
+      {
+        "item": "cornmeal",
+        "quantity": 2.0,
+        "unit": "tbsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 tbsp cornmeal"
+      },
+      {
+        "item": "harissa",
+        "quantity": 0.5,
+        "unit": "cup",
+        "for": [
+          "Charred Cauliflower Pitas with Halloumi and Harissa"
+        ],
+        "display": "\u00bd cup harissa"
+      },
+      {
+        "item": "hot sauce",
+        "quantity": 1.0,
+        "unit": "tsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "1 tsp hot sauce"
+      },
+      {
+        "item": "maple syrup",
+        "quantity": 2.0,
+        "unit": "tsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "2 tsp maple syrup"
+      },
+      {
+        "item": "nutritional yeast",
+        "quantity": 5.0,
+        "unit": "tsp",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "5 tsp nutritional yeast"
+      },
+      {
+        "item": "panko breadcrumbs",
+        "quantity": 1.0,
+        "unit": "cup",
+        "for": [
+          "Parmesan White Beans and Kale with Crunchy, Garlicky Bread Crumbs"
+        ],
+        "display": "1 cup panko breadcrumbs"
+      },
+      {
+        "item": "pearled barley",
+        "quantity": 1.0,
+        "unit": "cup",
+        "for": [
+          "Barley Bowls with Chickpeas, Roasted Vegetables & Avocado Dressing"
+        ],
+        "display": "1 cup pearled barley"
+      },
+      {
+        "item": "sliced almonds",
+        "quantity": 0.75,
+        "unit": "cup",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "\u00be cup sliced almonds"
+      },
+      {
+        "item": "vegetable stock",
+        "quantity": 1.0,
+        "unit": "cup",
+        "for": [
+          "Parmesan White Beans and Kale with Crunchy, Garlicky Bread Crumbs"
+        ],
+        "display": "1 cup vegetable stock"
+      }
+    ],
+    "other": [
+      {
+        "item": "firm or extra-firm tofu",
+        "quantity": 350.0,
+        "unit": "g",
+        "for": [
+          "Kale Power Salad with Spicy Almond Dressing"
+        ],
+        "display": "350 g firm or extra-firm tofu"
+      }
+    ]
+  },
+  "note": "Pantry staples (salt, pepper, oils, soy sauce, common vinegars, sugar, flour, butter, eggs, rice, garlic) are excluded - check you have them."
+}

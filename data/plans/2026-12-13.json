@@ -1,0 +1,123 @@
+{
+  "week_of": "2026-12-13",
+  "meals_requested": 4,
+  "nights": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday"
+  ],
+  "meals": [
+    {
+      "day": "Monday",
+      "id": "barley-bowls-chickpeas-avocado",
+      "name": "Barley Bowls with Chickpeas, Roasted Vegetables & Avocado Dressing",
+      "protein": "chickpeas",
+      "vegetarian": true,
+      "veg_sub_note": null,
+      "total_min": 45,
+      "servings": 4,
+      "source_url": null,
+      "nutrition_per_serving": {
+        "calories": 520,
+        "protein_g": 16,
+        "carbs_g": 68,
+        "fat_g": 20,
+        "fiber_g": 12,
+        "sodium_mg": 550,
+        "source": "estimated"
+      },
+      "tags": [
+        "bowl",
+        "vegan",
+        "roasted",
+        "make-ahead",
+        "hearty"
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "id": "parmesan-white-beans-kale-bread-crumbs",
+      "name": "Parmesan White Beans and Kale with Crunchy, Garlicky Bread Crumbs",
+      "protein": "beans",
+      "vegetarian": true,
+      "veg_sub_note": null,
+      "total_min": 50,
+      "servings": 5,
+      "source_url": null,
+      "nutrition_per_serving": {
+        "calories": 450,
+        "protein_g": 19,
+        "carbs_g": 53,
+        "fat_g": 20,
+        "fiber_g": 14,
+        "sodium_mg": 700,
+        "source": "estimated"
+      },
+      "tags": [
+        "one-pot",
+        "hearty",
+        "cozy"
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "id": "kale-power-salad-spicy-almond",
+      "name": "Kale Power Salad with Spicy Almond Dressing",
+      "protein": "tofu",
+      "vegetarian": true,
+      "veg_sub_note": null,
+      "total_min": 55,
+      "servings": 4,
+      "source_url": "https://thefirstmess.com/2022/02/02/kale-power-salad-vegan-spicy-almond-dressing/",
+      "nutrition_per_serving": {
+        "calories": 570,
+        "protein_g": 15,
+        "carbs_g": 45,
+        "fat_g": 38,
+        "fiber_g": 10,
+        "sodium_mg": 450,
+        "source": "estimated"
+      },
+      "tags": [
+        "salad",
+        "sheet-pan",
+        "hearty",
+        "bowl",
+        "gluten-free"
+      ]
+    },
+    {
+      "day": "Thursday",
+      "id": "charred-cauliflower-halloumi-pitas",
+      "name": "Charred Cauliflower Pitas with Halloumi and Harissa",
+      "protein": "halloumi",
+      "vegetarian": true,
+      "veg_sub_note": null,
+      "total_min": 30,
+      "servings": 4,
+      "source_url": "https://parentscanada.com/food/charred-cauliflower-pitas-with-halloumi-and-harissa-recipe/",
+      "nutrition_per_serving": {
+        "calories": 288,
+        "protein_g": 17,
+        "carbs_g": 24,
+        "fat_g": 19,
+        "fiber_g": null,
+        "sodium_mg": null,
+        "source": "site"
+      },
+      "tags": [
+        "sandwich",
+        "sheet-pan",
+        "hearty",
+        "quick"
+      ]
+    }
+  ],
+  "nutrition_avg_per_serving": {
+    "calories": 457,
+    "protein_g": 16.8,
+    "carbs_g": 47.5,
+    "fat_g": 24.2
+  }
+}
