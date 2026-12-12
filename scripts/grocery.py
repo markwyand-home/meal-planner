@@ -1,8 +1,8 @@
 """Build the weekly grocery list from a meal plan.
 
 Aggregates every non-pantry-staple ingredient across the week's 4 recipes,
-merges duplicate items across recipes (same name; "no unit" and "count" are the
-same thing, and an item with no quantity such as "avocado, for serving" folds into
+merges duplicate items across recipes (same name; teaspoons, tablespoons and cups
+add together; "no unit" and "count" are the same thing, and an item with no quantity such as "avocado, for serving" folds into
 the same item wherever it has one), and groups by store section. Writes data/plans/<week>_grocery.json and prints a readable list.
 
 Run: MEAL_PLANNER_HOME="<project dir>" cat scripts/grocery.py | python - [YYYY-MM-DD]
@@ -41,6 +41,22 @@ PLURAL = {"cup": "cups", "bag": "bags", "pint": "pints", "package": "packages",
           "sprig": "sprigs", "ear": "ears"}
 VULGAR = {1: "⅛", 2: "¼", 3: "⅜", 4: "½",
           5: "⅝", 6: "¾", 7: "⅞"}
+
+
+# Kitchen volume units combine: 2 tbsp + 1/4 cup of the same item is one line.
+VOLUME_TSP = {"tsp": 1, "tbsp": 3, "cup": 48}
+
+
+def volume_unit(total_tsp):
+    """Express a teaspoon total the way a recipe would: cups from 1/4 cup up (fmt_qty
+    rounds to eighths, so 16 tsp reads 3/8 cup), tablespoons below that when they come
+    out clean, else teaspoons. 18 tsp -> 3/8 cup; 4.5 tsp -> 1 1/2 tbsp; 5 tsp -> 5 tsp."""
+    if total_tsp >= 12:
+        return total_tsp / 48, "cup"
+    tbsp = total_tsp / 3
+    if tbsp >= 1 and abs(tbsp * 8 - round(tbsp * 8)) < 0.05:  # a clean eighth: 1 1/2 tbsp
+        return tbsp, "tbsp"
+    return total_tsp, "tsp"
 
 
 def fmt_qty(q, unit):
@@ -98,14 +114,15 @@ def main():
             if ing["pantry_staple"]:
                 continue
             # "no unit" and "count" both mean whole items, so they share one line.
-            key = (ing["item"], None if ing["unit"] in (None, "count") else ing["unit"])
+            vol = ing["unit"] in VOLUME_TSP and ing["quantity"] is not None
+            key = (ing["item"], "volume" if vol else (None if ing["unit"] in (None, "count") else ing["unit"]))
             e = merged.setdefault(key, {"item": ing["item"], "unit": ing["unit"], "quantity": 0.0,
                                         "has_qty": False, "category": ing["category"], "sources": [],
                                         "qualifier": ing.get("qualifier")})
             if not e["qualifier"] and ing.get("qualifier"):
                 e["qualifier"] = ing["qualifier"]
             if ing["quantity"] is not None:
-                e["quantity"] += ing["quantity"]
+                e["quantity"] += ing["quantity"] * (VOLUME_TSP[ing["unit"]] if vol else 1)
                 e["has_qty"] = True
             if r["name"] not in e["sources"]:
                 e["sources"].append(r["name"])
@@ -124,11 +141,13 @@ def main():
         del merged[key]
 
     sections = {}
-    for e in merged.values():
-        qty = e["quantity"] if e["has_qty"] else None
+    for (item, ukey), e in merged.items():
+        qty, unit = (e["quantity"] if e["has_qty"] else None), e["unit"]
+        if ukey == "volume":
+            qty, unit = volume_unit(e["quantity"])
         sections.setdefault(e["category"], []).append({
-            "item": e["item"], "quantity": qty, "unit": e["unit"], "for": e["sources"],
-            "display": fmt_display(e["item"], qty, e["unit"], e["qualifier"]),
+            "item": e["item"], "quantity": qty, "unit": unit, "for": e["sources"],
+            "display": fmt_display(e["item"], qty, unit, e["qualifier"]),
         })
     for items in sections.values():
         items.sort(key=lambda x: x["item"])
